@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: crash-test-pod
+spec:
+  containers:
+    - name: crash-test
+      image: busybox:latest
+      command: ["sh", "-c", "echo Application starting; exit 1"]
